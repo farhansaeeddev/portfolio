@@ -5,24 +5,34 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahzam | Creative Developer</title>
+  <title>Farhan Saeed | Junior Python Developer · Flask · SQL · Backend Development</title>
+  <meta name="description" content="Portfolio of Farhan Saeed — Junior Python Developer specializing in Flask, SQL, SQLite, REST APIs, data processing with Pandas & NumPy, machine learning fundamentals, and full-stack MERN development. Based in Islamabad, Pakistan.">
+  <meta name="keywords" content="Farhan Saeed, Junior Python Developer, Flask Developer, SQL, SQLite, Backend Development, Islamabad, Smart Health Monitoring System, MERN Stack, Machine Learning Fundamentals">
+  <meta name="author" content="Farhan Saeed">
 
-  <!-- Fonts -->  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Farhan Saeed | Junior Python Developer">
+  <meta property="og:description" content="Junior Python Developer | Flask | SQL | Backend Development. Explore projects including Smart Health Monitoring System and TaskFlow.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Farhan Saeed | Junior Python Developer">
+  <meta name="twitter:description" content="Junior Python Developer | Flask | SQL | Backend Development based in Islamabad, Pakistan.">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- CSS -->
   <link rel="stylesheet" href="./css/style.css">
   <link rel="stylesheet" href="./css/layout.css">
   <link rel="stylesheet" href="./css/skills.css">
-  
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
 </head>
 
 <body>
@@ -30,16 +40,15 @@
   <!-- ═══════════════════════════════════════════════
        LOADER
   ═══════════════════════════════════════════════ -->
-  <div class="loader" id="loader">
+  <div class="loader" id="loader" aria-hidden="true">
     <div class="loader-inner">
-      
       <div class="loader-line-wrap">
         <div class="loader-line"></div>
       </div>
       <div class="loader-texts">
-        <span class="loader-word" data-word="ITS">ITS</span>
-        <span class="loader-word gold" data-word="AHZAM">AHZAM</span>
-        <span class="loader-word" data-word="PORTFOLIO">PORTFOLIO</span>
+        <span class="loader-word" data-word="FARHAN">FARHAN</span>
+        <span class="loader-word accent" data-word="SAEED">SAEED</span>
+        <span class="loader-word" data-word="PYTHON.DEV">PYTHON.DEV</span>
       </div>
       <div class="loader-counter">
         <span id="loader-num">0</span>%
@@ -48,552 +57,972 @@
   </div>
 
   <!-- ═══════════════════════════════════════════════
-       CURSOR
+       CUSTOM CURSOR (Fine-pointer desktop only)
   ═══════════════════════════════════════════════ -->
-  <div class="cursor-dot"></div>
-  <div class="cursor-circle"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-circle" aria-hidden="true"></div>
 
   <!-- ═══════════════════════════════════════════════
-       HAMBURGER MENU ICON
+       TOP NAVIGATION & MENU TRIGGER
   ═══════════════════════════════════════════════ -->
-  <div class="menu-icon" id="menuIcon">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
+  <header class="top-nav" id="topNav">
+    <a href="#home" class="brand-logo" aria-label="Farhan Saeed Home">
+      <span class="brand-bracket">&lt;</span>farhan<span class="brand-accent">.py</span><span class="brand-bracket">/&gt;</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta-link">Contact</a>
+    </nav>
+
+    <button class="menu-icon" id="menuIcon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navSlideout">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
 
   <!-- ═══════════════════════════════════════════════
        SLIDE-OUT NAV
   ═══════════════════════════════════════════════ -->
- <div class="nav-slideout" id="navSlideout">
+  <aside class="nav-slideout" id="navSlideout" aria-label="Mobile and Drawer Navigation">
     <div class="nav-slideout-content">
-      <div class="nav-brand"><span>AHZAM</span></div>
+      <div class="nav-brand">
+        <span>FARHAN<em class="nav-brand-dot">.py</em></span>
+        <p class="nav-role">Junior Python Developer</p>
+      </div>
       <ul>
         <li><a href="#home" class="slideout-link"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
-        <li><a href="#about" class="slideout-link"><i class="fa-solid fa-user"></i><span>About</span></a></li>
-        <li><a href="#services" class="slideout-link"><i class="fa-solid fa-layer-group"></i><span>Services</span></a></li>
-        <li><a href="#skills" class="slideout-link"><i class="fa-solid fa-code"></i><span>Skills</span></a></li>
-        <li><a href="#projects" class="slideout-link"><i class="fa-solid fa-briefcase"></i><span>Work</span></a></li>
-        <li><a href="#testimonials" class="slideout-link"><i class="fa-solid fa-quote-left"></i><span>Reviews</span></a></li>
-        <li><a href="#contact" class="slideout-link"><i class="fa-solid fa-envelope"></i><span>Contact</span></a></li>
+        <li><a href="#about" class="slideout-link"><i class="fa-solid fa-user"></i><span>About Me</span></a></li>
+        <li><a href="#skills" class="slideout-link"><i class="fa-solid fa-code"></i><span>Technical Skills</span></a></li>
+        <li><a href="#projects" class="slideout-link"><i class="fa-solid fa-folder-open"></i><span>Featured Projects</span></a></li>
+        <li><a href="#experience" class="slideout-link"><i class="fa-solid fa-briefcase"></i><span>Work Experience</span></a></li>
+        <li><a href="#education" class="slideout-link"><i class="fa-solid fa-graduation-cap"></i><span>Education &amp; Training</span></a></li>
+        <li><a href="#services" class="slideout-link"><i class="fa-solid fa-layer-group"></i><span>What I Do</span></a></li>
+        <li><a href="#contact" class="slideout-link"><i class="fa-solid fa-envelope"></i><span>Contact Me</span></a></li>
       </ul>
       <div class="nav-social">
-        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://github.com/farhansaeeddev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/farhansaeed-dev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://x.com/farhansaeedweb" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.fiverr.com/farhan_excelpro" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><i class="fa-solid fa-briefcase"></i></a>
       </div>
     </div>
-  </div>
+  </aside>
 
-  <!-- ═══════════════════════════════════════════════
-       HERO SECTION
-  ═══════════════════════════════════════════════ -->
-  <section class="hero" id="home">
-  
-    <div class="hero-content">
-      <div class="hero-eyebrow">
-        <span class="dot"></span>
-        <span>Available for  work</span>
-      </div>
-      <div class="hero-title">
-        <div class="title-line-wrap"><h1 class="title-line">CREATIVE</h1></div>
-        <div class="title-line-wrap italic-wrap"><h1 class="title-line italic-line"><em>Developer</em></h1></div>
-        <div class="title-line-wrap"><h1 class="title-line">& DESIGNER</h1></div>
-      </div>
-      <p class="hero-desc">I'm Ahzam — I craft immersive digital experiences that live at the intersection of art and engineering. Front-end specialist. Pixel perfectionist.</p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
-        <a href="#contact" class="btn-ghost">Let's Talk</a>
-      </div>
-      
-    </div>
-    <div class="hero-visual">
-      <div class="hero-img-stack">
-        <div class="stack-img main-img">
-          <img src="./assests/hero.png" alt="Developer at work">
-          <div class="img-overlay"></div>
+  <main>
+
+    <!-- ═══════════════════════════════════════════════
+         1. HOME / HERO SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="dot pulse-dot"></span>
+          <i class="fa-brands fa-python"></i>
+          <span>Junior Python Developer · Islamabad, Pakistan</span>
         </div>
-       
-      </div>
-    </div>
-    
-  </section>
 
-  <!-- ═══════════════════════════════════════════════
-       MARQUEE / TICKER
-  ═══════════════════════════════════════════════ -->
-  <div class="marquee-section">
-    <div class="marquee-track">
-      <div class="marquee-content">
-        <span>HTML</span><span class="sep">✦</span>
-        <span>CSS</span><span class="sep">✦</span>
-        <span>JavaScript</span><span class="sep">✦</span>
-        <span>GSAP</span><span class="sep">✦</span>
-        <span>React</span><span class="sep">✦</span>
-        <span>Node.js</span><span class="sep">✦</span>
-        <span>PHP</span><span class="sep">✦</span>
-        <span>MySQL</span><span class="sep">✦</span>
-        <span>MongoDB</span><span class="sep">✦</span>
-        <span>UI/UX Design</span><span class="sep">✦</span>
-        <span>Responsive Design</span><span class="sep">✦</span>
-        <!-- Duplicate for seamless loop -->
-        <span>HTML</span><span class="sep">✦</span>
-        <span>CSS</span><span class="sep">✦</span>
-        <span>JavaScript</span><span class="sep">✦</span>
-        <span>GSAP</span><span class="sep">✦</span>
-        <span>React</span><span class="sep">✦</span>
-        <span>Node.js</span><span class="sep">✦</span>
-        <span>PHP</span><span class="sep">✦</span>
-        <span>MySQL</span><span class="sep">✦</span>
-        <span>MongoDB</span><span class="sep">✦</span>
-        <span>UI/UX Design</span><span class="sep">✦</span>
-        <span>Responsive Design</span><span class="sep">✦</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══════════════════════════════════════════════
-       ABOUT SECTION
-  ═══════════════════════════════════════════════ -->
-   
-<section class="about-section" id="about">
-  <div class="about-inner">
-    <div class="about-left">
-      <div class="section-label"><span class="dot"></span> About Me</div>
-      <h2 class="about-heading reveal-text">
-        Crafting the web<br>
-        one pixel<br>
-        at a time.
-      </h2>
-      <div class="about-img-wrap">
-        <img src="./assests/about.png" alt="Ahzam - Developer">
-        <div class="about-img-deco"></div>
-       
-      </div>
-    </div>
-    <div class="about-right">
-      <p class="about-bio">
-        I'm a passionate front-end developer based in Pakistan  developer based in Pakistan  based in Pakistan with a deep love for building things that live on the internet. I create clean, modern, and high-performance web experiences with meticulous attention to detail.
-      </p>
-      <p class="about-bio secondary">
-        My approach fuses technical precision with an artistic solid architecture developer based in Pakistan  developer based in Pakistan  developer based in Pakistan  and a distinctive visual identity that stands out from the crowd.
-      </p>
-      <div class="about-details">
-        <div class="detail-item">
-          <span class="detail-label">Name</span>
-          <span class="detail-val">Ahzam</span>
-        </div><div class="detail-item">
-          <span class="detail-label">Location</span>
-          <span class="detail-val">Pakistan</span>
-        </div><div class="detail-item">
-          <span class="detail-label">Experience</span>
-          <span class="detail-val">Web Development</span>
-        </div><div class="detail-item">
-          <span class="detail-label">Email</span>
-          <span class="detail-val">itsahzam.official@gmail.com</span>
+        <div class="hero-title">
+          <div class="title-line-wrap"><h1 class="title-line">PYTHON</h1></div>
+          <div class="title-line-wrap italic-wrap"><span class="title-line italic-line"><em>Backend</em></span></div>
+          <div class="title-line-wrap"><span class="title-line">ENGINEER</span></div>
         </div>
-      
-        <div class="detail-item">
-          <span class="detail-label">Status</span>
-          <span class="detail-val available">Open to Work ✓</span>
+
+        <p class="hero-role-bar">
+          Junior Python Developer &nbsp;|&nbsp; Flask &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Backend Development
+        </p>
+
+        <p class="hero-desc">
+          Building practical Flask web applications, structured SQL databases, and data-driven solutions with Python, Pandas, and Scikit-learn — complemented by full-stack MERN experience.
+        </p>
+
+        <div class="hero-terminal" aria-label="Developer summary snippet">
+          <span class="term-prompt">$</span>
+          <code>stack = [<span class="code-str">"Python"</span>, <span class="code-str">"Flask"</span>, <span class="code-str">"SQL"</span>, <span class="code-str">"Scikit-learn"</span>, <span class="code-str">"MERN"</span>]</code>
         </div>
-      </div>
-      <a href="#contact" class="btn-primary">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-  </div>
-</section>
-  <!-- ═══════════════════════════════════════════════
-       SERVICES SECTION
-  ═══════════════════════════════════════════════ -->
-<section class="services-section" id="services">
-  <!-- Marquee Area -->
-  <div class="services-marquee-wrap">
-    <div class="services-marquee-row row-left">
-      <h1 class="services-big-text">WHAT I DO <span>✦</span></h1>
-      <h1 class="services-big-text">WHAT I DO <span>✦</span></h1>
-      <h1 class="services-big-text">WHAT I DO <span>✦</span></h1>
-    </div>
-    
-    <div class="services-marquee-row row-right">
-      <h1 class="services-big-text outline">FOR YOU <span>✦</span></h1>
-      <h1 class="services-big-text outline">FOR YOU <span>✦</span></h1>
-      <h1 class="services-big-text outline">FOR YOU <span>✦</span></h1>
-    </div>
 
-    <div class="services-marquee-row row-left">
-      <h1 class="services-big-text">CREATIVE DESIGN <span>✦</span></h1>
-      <h1 class="services-big-text">CREATIVE DESIGN <span>✦</span></h1>
-      <h1 class="services-big-text">CREATIVE DESIGN <span>✦</span></h1>
-    </div>
-
-    <div class="services-marquee-row row-right">
-      <h1 class="services-big-text outline">CLEAN CODE <span>✦</span></h1>
-      <h1 class="services-big-text outline">CLEAN CODE <span>✦</span></h1>
-      <h1 class="services-big-text outline">CLEAN CODE <span>✦</span></h1>
-    </div>
-
-    <div class="services-marquee-row row-left">
-      <h1 class="services-big-text">WEB EXPERIENCES <span>✦</span></h1>
-      <h1 class="services-big-text">WEB EXPERIENCES <span>✦</span></h1>
-      <h1 class="services-big-text">WEB EXPERIENCES <span>✦</span></h1>
-    </div>
-
-    <div class="services-marquee-row row-right">
-      <h1 class="services-big-text outline">DIGITAL SOLUTIONS <span>✦</span></h1>
-      <h1 class="services-big-text outline">DIGITAL SOLUTIONS <span>✦</span></h1>
-      <h1 class="services-big-text outline">DIGITAL SOLUTIONS <span>✦</span></h1>
-    </div>
-  </div>
-
-  <!-- Services Cards Grid Inside Section -->
- <!-- <div class="our-services">
-  <div class="services-container">
-    
-    <div class="section-label">
-      <span class="dot"></span> About Me
-    </div>
-    
-    <div class="services-grid">
-      <div class="service-card" data-num="01">
-        <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
-        <h3>Front-End Development</h3>
-        <p>Pixel-perfect, responsive websites built with HTML, CSS, and JavaScript. Smooth animations, great UX.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-      <div class="service-card" data-num="02">
-        <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
-        <h3>UI / UX Design</h3>
-        <p>Clean, intuitive interfaces designed with user experience at the forefront. Figma to code, seamlessly.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-      <div class="service-card" data-num="03">
-        <div class="service-icon"><i class="fa-solid fa-server"></i></div>
-        <h3>Back-End Development</h3>
-        <p>Robust server-side logic with PHP, Node.js, and .NET. RESTful APIs and database architecture.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-      <div class="service-card" data-num="04">
-        <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-        <h3>Responsive Design</h3>
-        <p>Flawless experiences across all screen sizes. Mobile-first thinking baked into every project.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-      <div class="service-card" data-num="05">
-        <div class="service-icon"><i class="fa-solid fa-database"></i></div>
-        <h3>Database Management</h3>
-        <p>MySQL, MongoDB, PostgreSQL — clean schemas, optimised queries, and reliable data handling.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-      <div class="service-card" data-num="06">
-        <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-        <h3>Animation & Interaction</h3>
-        <p>GSAP, ScrollTrigger, and custom micro-interactions that make your site feel alive.</p>
-        <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
-      </div>
-    </div>
-
-  </div>
-</div> -->
-</section>
-
-  <!-- ═══════════════════════════════════════════════
-       SKILLS SECTION
-  ═══════════════════════════════════════════════ -->
-  <section class="skills-section" id="skills">
-    <div class="section-header">
-      <div class="section-label"><span class="dot"></span> Expertise</div>
-      <h2 class="section-title">My <em>Skills</em></h2>
-    </div>
-
-    <div class="card-container">
-      <!-- Frontend Card -->
-      <div class="card" id="card-1">
-        <div class="card-front">
-          <img src="./assests/1.png" alt="Frontend">          
-        </div>
-        <div class="card-back">`
-          <div class="card-content">
-            <h2>Frontend</h2>
-            <ul class="skills-list">
-              <li>HTML5 & CSS3</li>
-              <li>JavaScript (ES6+)</li>
-              <li>GSAP / ScrollTrigger</li>
-              <li>Responsive Design</li>
-            </ul>
-           
-          </div>
-        </div>
-      </div>
-
-      <!-- Backend Card -->
-      <div class="card" id="card-2">
-        <div class="card-front">
-          <img src="./assests/2.png" alt="Backend">
-        </div>
-        <div class="card-back">
-          <div class="card-content">
-            <h2>Backend</h2>
-            <ul class="skills-list">
-              <li>PHP & Laravel</li>
-              <li>C# / .NET</li>
-              <li>Node.js / Express</li>
-              <li>REST APIs</li>
-            </ul>
-            
-          </div>
-        </div>
-      </div>
-
-      <!-- Database Card -->
-      <div class="card" id="card-3">
-        <div class="card-front">
-          <img src="./assests/3.png" alt="Database">
-        </div>
-        <div class="card-back">
-          <div class="card-content">
-            <h2>Database</h2>
-            <ul class="skills-list">
-              <li>MySQL & SQL Server</li>
-              <li>MongoDB</li>
-              <li>PostgreSQL</li>
-              <li>Database Design</li>
-            </ul>
-            
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════
-       TOOLS / TECH STACK
-  ═══════════════════════════════════════════════ -->
-
-  <section class="tools-section">
-    <div class="tools-inner">
-      <div class="section-label"><span class="dot"></span> Tech Stack</div>
-      <h2 class="section-title">Tools I <em>Work With</em></h2>
-      
-      <div class="tools-slider-container">
-        <div class="tools-grid">
-          
-          <div class="tool-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
-          <div class="tool-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
-          <div class="tool-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-          <div class="tool-item"><i class="fa-brands fa-react"></i><span>React</span></div>
-          <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-          <div class="tool-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
-          <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-          <div class="tool-item"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
-          <div class="tool-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
-          <div class="tool-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
-          
-          <div class="tool-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
-          <div class="tool-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
-          <div class="tool-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-          <div class="tool-item"><i class="fa-brands fa-react"></i><span>React</span></div>
-          <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-          <div class="tool-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
-          <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-          <div class="tool-item"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
-          <div class="tool-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
-          <div class="tool-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-<!-- <section class="tools-section">
-  <div class="tools-inner">
-    <div class="section-label center"><span class="dot"></span> Tech Stack</div>
-    <h2 class="section-title center">Tools I <em>Work With</em></h2>
-    
-    <div class="tools-slider-container">
-      <div class="tools-grid">
-        <div class="tool-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
-        <div class="tool-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
-        <div class="tool-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-        <div class="tool-item"><i class="fa-brands fa-react"></i><span>React</span></div>
-        <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-        <div class="tool-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
-        <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-        <div class="tool-item"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
-        <div class="tool-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
-        <div class="tool-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
-        
-        <div class="tool-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
-        <div class="tool-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
-        <div class="tool-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
-        <div class="tool-item"><i class="fa-brands fa-react"></i><span>React</span></div>
-        <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
-        <div class="tool-item"><i class="fa-brands fa-php"></i><span>PHP</span></div>
-        <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
-        <div class="tool-item"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
-        <div class="tool-item"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
-        <div class="tool-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
-      </div>
-    </div>
-  </div>
-</section> -->
-
-  <!-- ═══════════════════════════════════════════════
-       PROJECTS SECTION
-  ═══════════════════════════════════════════════ -->
-  <section class="projects-section" id="projects">
-    <div class="projects-header">
-      <div class="section-label"><span class="dot"></span> Selected Work</div>
-      <h2 class="section-title">Featured <em>Projects</em></h2>
-    </div>
-
-    <div class="projects-list">
-
-      <!-- Project 1 -->
-      <div class="project-item">
-        <div class="project-num">01</div>
-        <div class="project-info">
-          <h3 class="project-title">Eightyeight — Car Dealership</h3>
-          <p class="project-desc">A premium automotive website with full-screen hero, gallery, and smooth scroll. Bold typographic identity built for a luxury car brand.</p>
-          <div class="project-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-        </div>
-        <div class="project-img">
-          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&h=400&fit=crop&q=80" alt="Car Project">
-        </div>
-        <div class="project-link"><a href="#"><i class="fa-solid fa-arrow-up-right"></i></a></div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="project-item">
-        <div class="project-num">02</div>
-        <div class="project-info">
-          <h3 class="project-title">Dev Portfolio v1</h3>
-          <p class="project-desc">First iteration of this portfolio — custom loader, GSAP-powered transitions, and a dark, editorial visual language.</p>
-          <div class="project-tags">
-            <span>GSAP</span><span>Lenis</span><span>CSS</span>
-          </div>
-        </div>
-        <div class="project-img">
-          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop&q=80" alt="Portfolio">
-        </div>
-        <div class="project-link"><a href="#"><i class="fa-solid fa-arrow-up-right"></i></a></div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="project-item">
-        <div class="project-num">03</div>
-        <div class="project-info">
-          <h3 class="project-title">E-Commerce Platform</h3>
-          <p class="project-desc">Full-stack store built with PHP and MySQL. Custom CMS, cart system, and a polished checkout flow.</p>
-          <div class="project-tags">
-            <span>PHP</span><span>MySQL</span><span>JavaScript</span>
-          </div>
-        </div>
-        <div class="project-img">
-          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop&q=80" alt="E-Commerce">
-        </div>
-        <div class="project-link"><a href="#"><i class="fa-solid fa-arrow-up-right"></i></a></div>
-      </div>
-
-      <!-- Project 4 -->
-      <div class="project-item">
-        <div class="project-num">04</div>
-        <div class="project-info">
-          <h3 class="project-title">Restaurant Booking App</h3>
-          <p class="project-desc">Node.js + MongoDB reservation system with real-time table management and email confirmations.</p>
-          <div class="project-tags">
-            <span>Node.js</span><span>MongoDB</span><span>Express</span>
-          </div>
-        </div>
-        <div class="project-img">
-          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop&q=80" alt="Restaurant">
-        </div>
-        <div class="project-link"><a href="#"><i class="fa-solid fa-arrow-up-right"></i></a></div>
-      </div>
-
-    </div>
-  </section>
-
- 
-
-  <!-- ═══════════════════════════════════════════════
-       CONTACT SECTION
-  ═══════════════════════════════════════════════ -->
-  <section class="contact-section" id="contact">
-    <div class="contact-inner">
-      <div class="contact-left">
-        <div class="section-label"><span class="dot"></span> Get In Touch</div>
-        <h2 class="contact-heading">
-          Let's Build<br>
-          <em>Something</em><br>
-          Together.
-        </h2>
-        <div class="contact-links">
-          <a href="mailto:ahzam@email.com" class="contact-link">
-            <i class="fa-solid fa-envelope"></i>
-            <span>ahzam@email.com</span>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">
+            View Featured Projects <i class="fa-solid fa-arrow-right"></i>
           </a>
-          <a href="tel:+923001234567" class="contact-link">
-            <i class="fa-solid fa-phone"></i>
-            <span>+92 300 123 4567</span>
-          </a>
-          <a href="#" class="contact-link">
-            <i class="fa-solid fa-location-dot"></i>
-            <span>Karachi, Pakistan</span>
+          <a href="#contact" class="btn-ghost">
+            Get In Touch <i class="fa-solid fa-paper-plane"></i>
           </a>
         </div>
-        <div class="contact-socials">
-          <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
-          <a href="#" class="social-btn"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <span class="stat-val">BSCS</span>
+            <span class="stat-lbl">Virtual University (2022–2026)</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="stat-val">Python + Flask</span>
+            <span class="stat-lbl">Primary Engineering Focus</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="stat-val">100+</span>
+            <span class="stat-lbl">Freelance Projects Delivered</span>
+          </div>
         </div>
       </div>
-      <div class="contact-right">
-        <div class="contact-form-wrap">
-          <div class="form-group">
-            <label>Your Name</label>
-            <input type="text" placeholder="John Doe">
+
+      <div class="hero-visual">
+        <div class="hero-img-stack">
+          <div class="stack-img main-img">
+            <img src="./assets/hero.jpg" alt="Farhan Saeed Python backend development workspace">
+            <div class="img-overlay"></div>
           </div>
-          <div class="form-group">
-            <label>Email Address</label>
-            <input type="email" placeholder="john@email.com">
+          <div class="hero-floating-badge badge-top">
+            <i class="fa-brands fa-python"></i>
+            <div>
+              <strong>Flask &amp; SQLite</strong>
+              <span>REST APIs · Auth · CRUD</span>
+            </div>
           </div>
-          <div class="form-group">
-            <label>Subject</label>
-            <input type="text" placeholder="Project Inquiry">
+          <div class="hero-floating-badge badge-bottom">
+            <i class="fa-solid fa-chart-line"></i>
+            <div>
+              <strong>Data &amp; ML</strong>
+              <span>Pandas · NumPy · Scikit-learn</span>
+            </div>
           </div>
-          <div class="form-group">
-            <label>Message</label>
-            <textarea placeholder="Tell me about your project..." style="width: 100%; height: 180px;"></textarea>
-          </div>
-          <button class="btn-primary full-width">
-            Send Message <i class="fa-solid fa-paper-plane"></i>
-          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         MARQUEE / TICKER
+    ═══════════════════════════════════════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>Python</span><span class="sep">✦</span>
+          <span>Flask</span><span class="sep">✦</span>
+          <span>SQL &amp; SQLite</span><span class="sep">✦</span>
+          <span>REST APIs</span><span class="sep">✦</span>
+          <span>Pandas</span><span class="sep">✦</span>
+          <span>NumPy</span><span class="sep">✦</span>
+          <span>Scikit-learn</span><span class="sep">✦</span>
+          <span>MongoDB</span><span class="sep">✦</span>
+          <span>React.js</span><span class="sep">✦</span>
+          <span>Node.js</span><span class="sep">✦</span>
+          <span>Git &amp; GitHub</span><span class="sep">✦</span>
+          <!-- Duplicate for seamless loop -->
+          <span>Python</span><span class="sep">✦</span>
+          <span>Flask</span><span class="sep">✦</span>
+          <span>SQL &amp; SQLite</span><span class="sep">✦</span>
+          <span>REST APIs</span><span class="sep">✦</span>
+          <span>Pandas</span><span class="sep">✦</span>
+          <span>NumPy</span><span class="sep">✦</span>
+          <span>Scikit-learn</span><span class="sep">✦</span>
+          <span>MongoDB</span><span class="sep">✦</span>
+          <span>React.js</span><span class="sep">✦</span>
+          <span>Node.js</span><span class="sep">✦</span>
+          <span>Git &amp; GitHub</span><span class="sep">✦</span>
         </div>
       </div>
     </div>
-  </section>
+
+    <!-- ═══════════════════════════════════════════════
+         2. ABOUT ME SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <div class="about-left">
+          <div class="section-label"><span class="dot"></span> About Me</div>
+          <h2 class="about-heading reveal-text">
+            Building practical<br>
+            Python backends<br>
+            and data apps.
+          </h2>
+          <div class="about-img-wrap">
+            <img src="./assets/about.jpg" alt="Software engineering monitor displaying database architecture and analytics charts">
+            <div class="about-img-caption">
+              <i class="fa-solid fa-terminal"></i>
+              <span>I-9 Sector, Islamabad · Open to Python Backend Opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <p class="about-bio">
+            I'm a Computer Science graduate with a strong interest in Python development, backend engineering, and data-driven applications.
+          </p>
+          <p class="about-bio secondary">
+            I enjoy building practical web applications, developing backend functionality, working with databases, and exploring machine learning.
+          </p>
+          <p class="about-bio secondary">
+            My experience includes Python, Flask, SQL, SQLite, JavaScript, React, Node.js, and MongoDB. I have also developed projects involving authentication, dashboards, health monitoring, data visualization, and machine learning.
+          </p>
+          <p class="about-bio secondary">
+            I'm continuously improving my development skills and looking for opportunities to contribute to real-world software projects.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Name</span>
+              <span class="detail-val">Farhan Saeed</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-val">I-9 Sector, Islamabad, Pakistan</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Education</span>
+              <span class="detail-val">BS Computer Science · Virtual University (2022–2026)</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Primary Stack</span>
+              <span class="detail-val">Python, Flask, SQL, SQLite</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <a href="mailto:farhansaeedweb@gmail.com" class="detail-val link-val">farhansaeedweb@gmail.com</a>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Status</span>
+              <span class="detail-val available">Open to Entry-Level Roles ✓</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#projects" class="btn-primary">Explore My Projects <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://github.com/farhansaeeddev" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+              <i class="fa-brands fa-github"></i> GitHub Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         3A. SKILLS 3D GSAP FLIP SHOWCASE
+    ═══════════════════════════════════════════════ -->
+    <section class="skills-section" id="skills">
+      <div class="section-header">
+        <div class="section-label center"><span class="dot"></span> Core Engineering Pillars</div>
+        <h2 class="section-title center">Technical <em>Skills</em></h2>
+      </div>
+
+      <div class="card-container">
+        <!-- Card 1: Python & Backend -->
+        <div class="card" id="card-1">
+          <div class="card-front">
+            <div class="card-front-badge">01 · Primary Focus</div>
+          </div>
+          <div class="card-back">
+            <div class="card-content">
+              <div class="card-tier-pill">Core Focus</div>
+              <h2>Python &amp; Backend</h2>
+              <ul class="skills-list">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>REST APIs</li>
+                <li>Authentication</li>
+                <li>CRUD Operations</li>
+                <li>Backend Development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Databases & Data/ML -->
+        <div class="card" id="card-2">
+          <div class="card-front">
+            <div class="card-front-badge">02 · Data &amp; Storage</div>
+          </div>
+          <div class="card-back">
+            <div class="card-content">
+              <div class="card-tier-pill">Data &amp; ML</div>
+              <h2>Data &amp; Databases</h2>
+              <ul class="skills-list">
+                <li>SQLite &amp; SQL</li>
+                <li>MongoDB &amp; Mongoose</li>
+                <li>Pandas &amp; NumPy</li>
+                <li>Scikit-learn</li>
+                <li>Data Processing &amp; Viz</li>
+                <li>ML Fundamentals</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Frontend & Dev Tools -->
+        <div class="card" id="card-3">
+          <div class="card-front">
+            <div class="card-front-badge">03 · Full-Stack &amp; Workflow</div>
+          </div>
+          <div class="card-back">
+            <div class="card-content">
+              <div class="card-tier-pill">MERN &amp; Tooling</div>
+              <h2>Frontend &amp; Tools</h2>
+              <ul class="skills-list">
+                <li>HTML5, CSS3 &amp; JavaScript</li>
+                <li>React.js &amp; Redux Toolkit</li>
+                <li>Tailwind CSS &amp; Bootstrap</li>
+                <li>Git, GitHub &amp; VS Code</li>
+                <li>Postman &amp; Jupyter</li>
+                <li>Vercel &amp; Render</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         3B. FULL TECHNICAL SKILLS CATEGORIES
+    ═══════════════════════════════════════════════ -->
+    <section class="skills-matrix-section" aria-label="Detailed Technical Skills Breakdown">
+      <div class="skills-matrix-inner">
+        <div class="skills-matrix-header">
+          <div>
+            <div class="section-label"><span class="dot"></span> Organized Stack</div>
+            <h3 class="matrix-title">Complete Skill <em>Breakdown</em></h3>
+          </div>
+          <p class="matrix-note">
+            Skills are categorized honestly based on real project usage — prioritizing Python backend development while keeping MERN &amp; tooling ready for full-stack collaboration.
+          </p>
+        </div>
+
+        <div class="skills-categories-grid">
+          <!-- Category 1 -->
+          <article class="skill-cat-card primary-cat">
+            <div class="skill-cat-head">
+              <div class="skill-cat-icon"><i class="fa-brands fa-python"></i></div>
+              <div>
+                <span class="skill-level-tag">Primary Focus</span>
+                <h4>Python &amp; Backend</h4>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>REST APIs</span>
+              <span>Authentication</span>
+              <span>CRUD Operations</span>
+              <span>Backend Development</span>
+            </div>
+          </article>
+
+          <!-- Category 2 -->
+          <article class="skill-cat-card">
+            <div class="skill-cat-head">
+              <div class="skill-cat-icon"><i class="fa-solid fa-database"></i></div>
+              <div>
+                <span class="skill-level-tag">Practical Project Use</span>
+                <h4>Databases</h4>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span>SQLite</span>
+              <span>SQL</span>
+              <span>MongoDB</span>
+              <span>Mongoose</span>
+            </div>
+          </article>
+
+          <!-- Category 3 -->
+          <article class="skill-cat-card">
+            <div class="skill-cat-head">
+              <div class="skill-cat-icon"><i class="fa-solid fa-brain"></i></div>
+              <div>
+                <span class="skill-level-tag">Applied &amp; Fundamentals</span>
+                <h4>Data Science &amp; Machine Learning</h4>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-learn</span>
+              <span>Data Processing</span>
+              <span>Data Visualization</span>
+              <span>Machine Learning Fundamentals</span>
+            </div>
+          </article>
+
+          <!-- Category 4 -->
+          <article class="skill-cat-card">
+            <div class="skill-cat-head">
+              <div class="skill-cat-icon"><i class="fa-brands fa-react"></i></div>
+              <div>
+                <span class="skill-level-tag">Full-Stack Strength</span>
+                <h4>Frontend Development</h4>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React.js</span>
+              <span>Redux Toolkit</span>
+              <span>Tailwind CSS</span>
+              <span>Bootstrap</span>
+            </div>
+          </article>
+
+          <!-- Category 5 -->
+          <article class="skill-cat-card wide-cat">
+            <div class="skill-cat-head">
+              <div class="skill-cat-icon"><i class="fa-solid fa-toolbox"></i></div>
+              <div>
+                <span class="skill-level-tag">Daily Workflow</span>
+                <h4>Developer Tools</h4>
+              </div>
+            </div>
+            <div class="skill-chips">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>VS Code</span>
+              <span>Postman</span>
+              <span>Jupyter Notebook</span>
+              <span>Vercel</span>
+              <span>Render</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         TOOLS / TECH STACK MARQUEE
+    ═══════════════════════════════════════════════ -->
+    <section class="tools-section" aria-label="Developer Tools Marquee">
+      <div class="tools-inner">
+        <div class="section-label center"><span class="dot"></span> Ecosystem</div>
+        <h2 class="section-title center">Tools I <em>Build With</em></h2>
+
+        <div class="tools-slider-container">
+          <div class="tools-grid">
+            <div class="tool-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            <div class="tool-item"><i class="fa-solid fa-pepper-hot"></i><span>Flask</span></div>
+            <div class="tool-item"><i class="fa-solid fa-database"></i><span>SQLite &amp; SQL</span></div>
+            <div class="tool-item"><i class="fa-solid fa-table"></i><span>Pandas &amp; NumPy</span></div>
+            <div class="tool-item"><i class="fa-solid fa-robot"></i><span>Scikit-learn</span></div>
+            <div class="tool-item"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+            <div class="tool-item"><i class="fa-brands fa-react"></i><span>React.js</span></div>
+            <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+            <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="tool-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tool-item"><i class="fa-solid fa-paper-plane"></i><span>Postman</span></div>
+            <div class="tool-item"><i class="fa-solid fa-book-open"></i><span>Jupyter Notebook</span></div>
+            <div class="tool-item"><i class="fa-solid fa-cloud-arrow-up"></i><span>Vercel &amp; Render</span></div>
+
+            <!-- Duplicate for seamless GSAP loop -->
+            <div class="tool-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            <div class="tool-item"><i class="fa-solid fa-pepper-hot"></i><span>Flask</span></div>
+            <div class="tool-item"><i class="fa-solid fa-database"></i><span>SQLite &amp; SQL</span></div>
+            <div class="tool-item"><i class="fa-solid fa-table"></i><span>Pandas &amp; NumPy</span></div>
+            <div class="tool-item"><i class="fa-solid fa-robot"></i><span>Scikit-learn</span></div>
+            <div class="tool-item"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+            <div class="tool-item"><i class="fa-brands fa-react"></i><span>React.js</span></div>
+            <div class="tool-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+            <div class="tool-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="tool-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tool-item"><i class="fa-solid fa-paper-plane"></i><span>Postman</span></div>
+            <div class="tool-item"><i class="fa-solid fa-book-open"></i><span>Jupyter Notebook</span></div>
+            <div class="tool-item"><i class="fa-solid fa-cloud-arrow-up"></i><span>Vercel &amp; Render</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         4. FEATURED PROJECTS SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="projects-section" id="projects">
+      <div class="projects-inner">
+        <div class="projects-header">
+          <div class="section-label"><span class="dot"></span> Selected Engineering Work</div>
+          <h2 class="section-title">Featured <em>Projects</em></h2>
+        </div>
+
+        <!-- MAIN FEATURED PROJECT: Project 1 -->
+        <article class="project-featured-card">
+          <div class="project-featured-media">
+            <img src="./assets/project-shms.jpg" alt="Smart Health Monitoring System Flask and ML analytics dashboard preview">
+            <span class="project-status-badge featured-badge">
+              <i class="fa-solid fa-star"></i> Main Featured Project
+            </span>
+          </div>
+
+          <div class="project-featured-body">
+            <div class="project-meta-row">
+              <span class="project-num-tag">01 / PYTHON · FLASK · ML</span>
+              <span class="project-verified-tag"><i class="fa-solid fa-circle-check"></i> Live &amp; Deployed</span>
+            </div>
+
+            <h3 class="project-card-title">Smart Health Monitoring System</h3>
+            <p class="project-card-desc">
+              A full-featured Flask &amp; SQLite health tracking platform built to record vital signs, visualize longitudinal trends, calculate BMI, run Scikit-learn ML risk indicators, import/export CSV &amp; Excel data, and generate downloadable PDF health reports.
+            </p>
+
+            <div class="project-features-wrap">
+              <span class="features-heading">Key Capabilities</span>
+              <ul class="project-features-grid">
+                <li><i class="fa-solid fa-check"></i> User Authentication</li>
+                <li><i class="fa-solid fa-check"></i> Admin Dashboard</li>
+                <li><i class="fa-solid fa-check"></i> Health Record Management</li>
+                <li><i class="fa-solid fa-check"></i> Blood Pressure &amp; Glucose Tracking</li>
+                <li><i class="fa-solid fa-check"></i> BMI Calculation</li>
+                <li><i class="fa-solid fa-check"></i> Health Analytics &amp; Charts</li>
+                <li><i class="fa-solid fa-check"></i> ML Risk Indicators</li>
+                <li><i class="fa-solid fa-check"></i> CSV &amp; Excel Import/Export</li>
+                <li><i class="fa-solid fa-check"></i> PDF Health Reports</li>
+              </ul>
+            </div>
+
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-learn</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://smart-health-monitoring-system-flas.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="https://github.com/farhansaeeddev/Smart-Health-Monitoring-System" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                <i class="fa-brands fa-github"></i> GitHub Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SECONDARY FEATURED PROJECTS GRID -->
+        <div class="projects-grid">
+
+          <!-- Project 2: TaskFlow -->
+          <article class="project-card">
+            <div class="project-card-media">
+              <img src="./assets/project-taskflow.jpg" alt="TaskFlow MERN Task Manager Kanban board and analytics preview">
+              <span class="project-status-badge completed-badge">
+                <i class="fa-solid fa-circle-check"></i> Completed · Live
+              </span>
+            </div>
+
+            <div class="project-card-content">
+              <span class="project-num-tag">02 / MERN STACK</span>
+              <h3 class="project-card-title">TaskFlow – MERN Task Manager</h3>
+              <p class="project-card-desc">
+                Full-stack task management platform powered by MongoDB, Express.js, React.js, and Node.js with JWT security, interactive Kanban workflow, search/filtering, analytics dashboard, and Light/Dark themes.
+              </p>
+
+              <ul class="project-features-compact">
+                <li><i class="fa-solid fa-check"></i> User Authentication (JWT)</li>
+                <li><i class="fa-solid fa-check"></i> Task Management &amp; Kanban Board</li>
+                <li><i class="fa-solid fa-check"></i> Search and Filtering</li>
+                <li><i class="fa-solid fa-check"></i> Analytics Dashboard &amp; Light/Dark Mode</li>
+              </ul>
+
+              <div class="project-tags">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Tailwind CSS</span>
+                <span>JWT</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://taskflow-mern-task-manager.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary small-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+                <a href="https://github.com/farhansaeeddev/taskflow-mern-task-manager" target="_blank" rel="noopener noreferrer" class="btn-ghost small-btn">
+                  <i class="fa-brands fa-github"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Nexora Drive (In Progress) -->
+          <article class="project-card">
+            <div class="project-card-media">
+              <img src="./assets/project-nexora.jpg" alt="Nexora Drive personal cloud storage application preview">
+              <span class="project-status-badge progress-badge">
+                <i class="fa-solid fa-code-branch"></i> In Progress
+              </span>
+            </div>
+
+            <div class="project-card-content">
+              <span class="project-num-tag">03 / NODE · EXPRESS · EJS</span>
+              <h3 class="project-card-title">Nexora Drive</h3>
+              <p class="project-card-desc">
+                A personal cloud storage web application featuring cookie-based JWT authentication, Multer file uploads, starred/trash file management, and dark mode. Currently labeled <strong>In Progress</strong> while transitioning from local Multer disk storage to persistent cloud storage.
+              </p>
+
+              <ul class="project-features-compact">
+                <li><i class="fa-solid fa-check"></i> Auth with JWT &amp; httpOnly Cookies</li>
+                <li><i class="fa-solid fa-check"></i> File Uploads via Multer &amp; Downloads</li>
+                <li><i class="fa-solid fa-check"></i> Starred, Recent &amp; Trash Management</li>
+                <li><i class="fa-solid fa-clock"></i> Cloud Storage &amp; Serverless Deployment Pending</li>
+              </ul>
+
+              <div class="project-tags">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>Mongoose</span>
+                <span>EJS</span>
+                <span>JWT</span>
+                <span>Multer</span>
+                <span>Tailwind CSS</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/farhansaeeddev/nexora-drive" target="_blank" rel="noopener noreferrer" class="btn-ghost small-btn">
+                  <i class="fa-brands fa-github"></i> View Repository
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         5. WORK / FREELANCE EXPERIENCE SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="experience-section" id="experience">
+      <div class="experience-inner">
+        <div class="experience-header">
+          <div class="section-label"><span class="dot"></span> Freelance Experience</div>
+          <h2 class="section-title">Work <em>Experience</em></h2>
+          <p class="experience-disclaimer">
+            <i class="fa-solid fa-circle-info"></i>
+            Freelance operations experience is kept distinct from my software &amp; Python backend engineering projects.
+          </p>
+        </div>
+
+        <article class="experience-card">
+          <div class="exp-top">
+            <div>
+              <span class="exp-platform-pill">
+                <i class="fa-solid fa-briefcase"></i> Fiverr Freelance Marketplace
+              </span>
+              <h3 class="exp-role">Freelance Data Entry &amp; Web Research Specialist</h3>
+            </div>
+            <div class="exp-duration">
+              <i class="fa-regular fa-calendar"></i>
+              <span>December 2022 – Present</span>
+            </div>
+          </div>
+
+          <div class="exp-metrics">
+            <div class="exp-metric-box">
+              <strong>3+ Years</strong>
+              <span>Freelance Experience</span>
+            </div>
+            <div class="exp-metric-box">
+              <strong>100+</strong>
+              <span>Completed Projects</span>
+            </div>
+            <div class="exp-metric-box">
+              <strong>Data &amp; Web</strong>
+              <span>Structured Delivery</span>
+            </div>
+          </div>
+
+          <p class="exp-summary">
+            Delivered over 100 client projects on Fiverr with consistent accuracy, deadline discipline, and structured data workflows — building strong attention to detail and spreadsheet/data hygiene that carries directly into SQL and Python data engineering.
+          </p>
+
+          <div class="exp-deliverables">
+            <span><i class="fa-solid fa-check"></i> Data Entry</span>
+            <span><i class="fa-solid fa-check"></i> Excel Data Management</span>
+            <span><i class="fa-solid fa-check"></i> Web Research</span>
+            <span><i class="fa-solid fa-check"></i> Data Collection</span>
+            <span><i class="fa-solid fa-check"></i> Website Maintenance</span>
+          </div>
+
+          <div class="exp-footer">
+            <a href="https://www.fiverr.com/farhan_excelpro" target="_blank" rel="noopener noreferrer" class="btn-ghost small-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> View Fiverr Profile
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         6. EDUCATION & CERTIFICATIONS / TRAINING SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="education-section" id="education">
+      <div class="education-inner">
+        <div class="section-header-left">
+          <div class="section-label"><span class="dot"></span> Academic Background &amp; Training</div>
+          <h2 class="section-title">Education &amp; <em>Learning</em></h2>
+        </div>
+
+        <div class="education-grid">
+          <!-- Formal Degree -->
+          <article class="edu-card degree-card">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <span class="edu-period">2022 – 2026</span>
+            <h3>BS Computer Science</h3>
+            <p class="edu-org">Virtual University of Pakistan</p>
+            <p class="edu-desc">
+              Undergraduate computer science degree covering data structures, databases, software engineering, and algorithms — culminating in the Flask &amp; Scikit-learn Smart Health Monitoring System capstone.
+            </p>
+            <span class="edu-badge completed-edu">Undergraduate Program</span>
+          </article>
+
+          <!-- Training & Ongoing Learning -->
+          <div class="training-panel">
+            <div class="training-panel-head">
+              <h3>DigiSkills Training Program</h3>
+              <span class="learning-status-pill">
+                <i class="fa-solid fa-spinner"></i> Currently Learning / Training Tracks
+              </span>
+            </div>
+            <p class="training-note">
+              Ongoing technical training tracks pursued alongside university coursework (labeled transparently as currently learning rather than completed certifications).
+            </p>
+
+            <div class="training-list">
+              <div class="training-item">
+                <div>
+                  <h4>AI using Python</h4>
+                  <span>DigiSkills Training Program</span>
+                </div>
+                <span class="track-pill">Currently Learning</span>
+              </div>
+
+              <div class="training-item">
+                <div>
+                  <h4>Full Stack Development with MERN</h4>
+                  <span>DigiSkills Training Program</span>
+                </div>
+                <span class="track-pill">Currently Learning</span>
+              </div>
+
+              <div class="training-item">
+                <div>
+                  <h4>AI-Assisted Software Development (Vibe Coding)</h4>
+                  <span>DigiSkills</span>
+                </div>
+                <span class="track-pill">Currently Learning</span>
+              </div>
+
+              <div class="training-item">
+                <div>
+                  <h4>Cloud Computing</h4>
+                  <span>DigiSkills</span>
+                </div>
+                <span class="track-pill">Currently Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         7. WHAT I DO / SERVICES SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="services-section" id="services">
+      <!-- Signature GSAP Cross-Scrolling Marquee -->
+      <div class="services-marquee-wrap" aria-hidden="true">
+        <div class="services-marquee-row row-left">
+          <span class="services-big-text">WHAT I DO <span>✦</span></span>
+          <span class="services-big-text">WHAT I DO <span>✦</span></span>
+          <span class="services-big-text">WHAT I DO <span>✦</span></span>
+        </div>
+
+        <div class="services-marquee-row row-right">
+          <span class="services-big-text outline">PYTHON &amp; FLASK <span>✦</span></span>
+          <span class="services-big-text outline">PYTHON &amp; FLASK <span>✦</span></span>
+          <span class="services-big-text outline">PYTHON &amp; FLASK <span>✦</span></span>
+        </div>
+
+        <div class="services-marquee-row row-left">
+          <span class="services-big-text">SQL &amp; BACKEND <span>✦</span></span>
+          <span class="services-big-text">SQL &amp; BACKEND <span>✦</span></span>
+          <span class="services-big-text">SQL &amp; BACKEND <span>✦</span></span>
+        </div>
+
+        <div class="services-marquee-row row-right">
+          <span class="services-big-text outline">DATA &amp; ML APPS <span>✦</span></span>
+          <span class="services-big-text outline">DATA &amp; ML APPS <span>✦</span></span>
+          <span class="services-big-text outline">DATA &amp; ML APPS <span>✦</span></span>
+        </div>
+      </div>
+
+      <!-- Services Cards Grid -->
+      <div class="our-services">
+        <div class="services-container">
+          <div class="services-header-row">
+            <div>
+              <div class="section-label"><span class="dot"></span> Capabilities</div>
+              <h2 class="section-title">What I <em>Do</em></h2>
+            </div>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card" data-num="01">
+              <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+              <h3>Python &amp; Flask Backends</h3>
+              <p>Developing structured server-side web apps, RESTful routes, authentication flows, and maintainable CRUD operations with Python and Flask.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+            <div class="service-card" data-num="02">
+              <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>SQL &amp; Database Engineering</h3>
+              <p>Designing relational schemas in SQLite and SQL, plus document schemas in MongoDB and Mongoose for reliable application persistence.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+            <div class="service-card" data-num="03">
+              <div class="service-icon"><i class="fa-solid fa-chart-area"></i></div>
+              <h3>Data Processing &amp; Analytics</h3>
+              <p>Cleaning, transforming, and visualizing datasets with Pandas, NumPy, CSV/Excel pipelines, and interactive dashboard charts.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+            <div class="service-card" data-num="04">
+              <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>ML Integration Fundamentals</h3>
+              <p>Integrating introductory Scikit-learn models into Python backends to surface practical risk indicators and data-backed insights.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+            <div class="service-card" data-num="05">
+              <div class="service-icon"><i class="fa-brands fa-react"></i></div>
+              <h3>Full-Stack MERN Interfaces</h3>
+              <p>Building responsive React.js, Tailwind CSS, and Express/Node.js applications with JWT auth and modern dashboard layouts.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+
+            <div class="service-card" data-num="06">
+              <div class="service-icon"><i class="fa-solid fa-table-list"></i></div>
+              <h3>Data &amp; Web Operations</h3>
+              <p>Supporting clients with accurate Excel data management, structured web research, data collection, and routine website maintenance.</p>
+              <div class="service-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         8. CONTACT ME SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <div class="section-label"><span class="dot"></span> Get In Touch</div>
+          <h2 class="contact-heading">
+            Let's Build<br>
+            <em>Reliable</em><br>
+            Software.
+          </h2>
+          <p class="contact-intro">
+            Looking for an entry-level Python Developer role, backend internship, or dependable freelance data support? Reach out directly via email, phone, or any platform below.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:farhansaeedweb@gmail.com" class="contact-link">
+              <i class="fa-solid fa-envelope"></i>
+              <span>farhansaeedweb@gmail.com</span>
+            </a>
+            <a href="tel:+923175211573" class="contact-link">
+              <i class="fa-solid fa-phone"></i>
+              <span>+92 317 5211573</span>
+            </a>
+            <div class="contact-link static-link">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>I-9 Sector, Islamabad, Pakistan</span>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/farhansaeeddev" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/farhansaeed-dev" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.fiverr.com/farhan_excelpro" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Fiverr">
+              <i class="fa-solid fa-briefcase"></i>
+            </a>
+            <a href="https://x.com/farhansaeedweb" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (Twitter)">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form-wrap" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input id="contactName" name="name" type="text" placeholder="Recruiter / Client Name" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input id="contactEmail" name="email" type="email" placeholder="you@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input id="contactSubject" name="subject" type="text" placeholder="Junior Python Developer Opportunity">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" placeholder="Tell me about the role or project..." required></textarea>
+            </div>
+            <div class="contact-form-actions">
+              <button type="submit" class="btn-primary full-width">
+                Send via Email Client <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              <button type="button" id="copyEmailBtn" class="btn-ghost full-width">
+                <i class="fa-regular fa-copy"></i> Copy Email Address
+              </button>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- ═══════════════════════════════════════════════
-       FOOTER
+       9. FOOTER
   ═══════════════════════════════════════════════ -->
   <footer class="footer">
     <div class="footer-top">
-      <span class="footer-logo">AHZAM</span>
-      <span class="footer-tagline">Creative Developer & Designer</span>
+      <span class="footer-logo">FARHAN SAEED</span>
+      <span class="footer-tagline">Junior Python Developer | Flask | SQL | Backend Development</span>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 Ahzam. All rights reserved.</span>
-      <div class="footer-links">
+      <span>&copy; 2026 Farhan Saeed. All rights reserved.</span>
+      <nav class="footer-links" aria-label="Footer Navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#projects">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-      </div>
+      </nav>
     </div>
-    <div class="footer-big-text">AHZAM</div>
+    <div class="footer-big-text" aria-hidden="true">FARHAN</div>
   </footer>
 
   <!-- ═══════════════════════════════════════════════
@@ -605,6 +1034,6 @@
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="./js/script.js"></script>
   <script src="./js/tools.js"></script>
-  
+
 </body>
 </html>

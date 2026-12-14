@@ -1,67 +1,59 @@
-# 🚀 Creative Frontend Portfolio | Built with GSAP
+# Farhan Saeed — Python Developer Portfolio
 
-Welcome to my portfolio repository! This is a high-performance, immersive, and visually striking digital experience crafted to showcase my skills, projects, and passion for creative web development.
+Personal developer portfolio for **Farhan Saeed** (**Junior Python Developer | Flask | SQL | Backend Development**), built with HTML5, CSS3, ES6 JavaScript, GSAP (ScrollTrigger + ScrollToPlugin), and Lenis Smooth Scroll.
 
-👉 **[Live Demo Available Here](https://ahzamazeem.github.io/Gsap_Portfolio/)**
+## Features
 
----
+- **Python-Focused Positioning:** Highlights backend engineering with Python, Flask, SQL, SQLite, data processing, and machine learning fundamentals while showcasing MERN stack capabilities as a secondary strength.
+- **GSAP & Lenis Animations:** Custom intro loader, ScrollTrigger clip-path text reveals, pinned 3D flip skill cards, cross-scrolling service marquee, and interactive infinite tools ticker with `prefers-reduced-motion` support.
+- **Featured Projects:**
+  - **Smart Health Monitoring System** *(Main Featured Project)* — Python, Flask, SQLite, Pandas, NumPy, Scikit-learn
+  - **TaskFlow – MERN Task Manager** — MongoDB, Express.js, React.js, Node.js, Tailwind CSS, JWT
+  - **Nexora Drive** *(In Progress)* — Node.js, Express.js, MongoDB, Mongoose, EJS, JWT, Multer
+- **Separated Experience & Honest Training Labels:** Distinct freelance operations section (Fiverr, Dec 2022 – Present, 100+ projects) and clearly labeled ongoing DigiSkills learning tracks.
+- **Responsive & Accessible:** Adapts cleanly across desktop, tablet, and mobile viewports with zero build-step requirements for Vercel or GitHub Pages.
 
-## ✨ Features
-
-- **Immersive Visuals:** A premium dark, editorial aesthetic tailored for modern web standards.
-- **Smooth Animations:** Powered by GSAP and ScrollTrigger for buttery-smooth transitions, custom loaders, and text effects.
-- **Fluid Scrolling:** Integrated with Lenis Smooth Scroll for a flawless user experience.
-- **Fully Responsive:** Meticulously optimized for all screen sizes, from mobile phones to ultra-wide monitors.
-- **Dynamic Projects Section:** Interactive layouts highlighting featured frontend and full-stack work.
-
----
-
-## 🛠️ Tech Stack
-
-- **Core:** HTML5, CSS3, JavaScript (ES6+)
-- **Animation:** GSAP (GreenSock Animation Platform) & ScrollTrigger
-- **Scroll Engine:** Lenis Smooth Scroll
-- **Design Aesthetic:** Typography-focused UI/UX, minimalist layout
-
----
-
-## 📁 Repository Structure
+## Project Structure
 
 ```text
-├── index.html          # Main entry point and layout
+├── index.html
+├── vercel.json
 ├── css/
-│   └── style.css       # Core styles and responsive media queries
+│   ├── style.css
+│   ├── layout.css
+│   └── skills.css
 ├── js/
-│   └── main.js         # GSAP animations, loaders, and core logic
-└── assets/             # Images, project screenshots, and custom SVGs
+│   ├── script.js
+│   └── tools.js
+└── assets/
+    ├── favicon.svg
+    ├── hero.jpg
+    ├── about.jpg
+    ├── skills-panorama.jpg
+    ├── project-shms.jpg
+    ├── project-taskflow.jpg
+    └── project-nexora.jpg
 ```
 
----
+## Local Preview
 
-## 🚀 Getting Started
+Run any static server from the project root:
 
-If you want to run this project locally, follow these simple steps:
+```bash
+python -m http.server 8000
+```
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate into the directory:**
-   ```bash
-   cd Gsap_Portfolio
-   ```
-3. **Open the project:**
-   Simply double-click `index.html` or use the **Live Server** extension in VS Code.
+Then open `http://localhost:8000` in your browser.
 
----
+## Deployment (Vercel / GitHub)
 
-## 🤝 Let's Connect!
+1. Push this directory to a GitHub repository under `https://github.com/farhansaeeddev`.
+2. Import the repository into Vercel — `vercel.json` is preconfigured for static hosting with asset caching and clean URLs.
 
-I'm **Ahzam** — a Creative Developer & Designer specializing in crafting digital experiences at the intersection of art and engineering.
+## Contact
 
-- **Email:** [itsahzam.official@gmail.com](mailto:itsahzam.official@gmail.com)
-- **Location:** Pakistan
-- **LinkedIn:** [Your LinkedIn Profile Link Here]
-
----
-⭐️ *If you like this portfolio, don't forget to give this repository a star!*
+- **Email:** [farhansaeedweb@gmail.com](mailto:farhansaeedweb@gmail.com)
+- **GitHub:** [github.com/farhansaeeddev](https://github.com/farhansaeeddev)
+- **LinkedIn:** [linkedin.com/in/farhansaeed-dev](https://linkedin.com/in/farhansaeed-dev)
+- **Fiverr:** [fiverr.com/farhan_excelpro](https://www.fiverr.com/farhan_excelpro)
+- **X (Twitter):** [x.com/farhansaeedweb](https://x.com/farhansaeedweb)
